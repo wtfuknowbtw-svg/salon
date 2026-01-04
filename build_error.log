@@ -1,0 +1,20 @@
+
+> salon@0.0.0 build
+> vite build
+
+[36mvite v7.3.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 3 modules transformed.
+Γ£ù Build failed in 276ms
+error during build:
+[vite:css] [postcss] It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+file: L:/salon/src/index.css:undefined:NaN
+    at lt (L:\salon\node_modules\tailwindcss\dist\lib.js:38:1643)
+    at LazyResult.runOnRoot (L:\salon\node_modules\postcss\lib\lazy-result.js:361:16)
+    at LazyResult.runAsync (L:\salon\node_modules\postcss\lib\lazy-result.js:290:26)
+    at async runPostCSS (file:///L:/salon/node_modules/vite/dist/node/chunks/config.js:30144:19)
+    at async compilePostCSS (file:///L:/salon/node_modules/vite/dist/node/chunks/config.js:30128:6)
+    at async compileCSS (file:///L:/salon/node_modules/vite/dist/node/chunks/config.js:30058:26)
+    at async Object.handler (file:///L:/salon/node_modules/vite/dist/node/chunks/config.js:29591:54)
+    at async transform (file:///L:/salon/node_modules/rollup/dist/es/shared/node-entry.js:21234:16)
+    at async ModuleLoader.addModuleSource (file:///L:/salon/node_modules/rollup/dist/es/shared/node-entry.js:21448:36)
